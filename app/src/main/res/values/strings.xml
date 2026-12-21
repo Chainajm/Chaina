@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Chaina Football</string>
+    <string name="cd_stadium_hero">Night floodlit football stadium pitch</string>
+    <string name="cd_trophy">Chaina Super League championship trophy</string>
+    <string name="cd_quick_match_bg">Football boot striking ball on turf</string>
+    <string name="cd_club_badge">Club crest badge</string>
+    <string name="cd_pause">Pause match</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play">Play match</string>
+    <string name="cd_app_logo">Chaina Football crest</string>
+</resources>

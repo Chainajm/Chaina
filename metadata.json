@@ -1,0 +1,6 @@
+{
+  "name": "Chaina Football",
+  "description": "Play realistic human football with 6 full 20-team leagues, Chaina Super League, Career Mode, Knockout Tournaments, live joystick and A/B/C controls, and saved season progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
